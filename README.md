@@ -9,7 +9,7 @@ scores every privileged session against its peer cohort, an intent-chain graph c
 escalation before it completes, and access is granted only through short-lived, cryptographically scoped
 capability tokens that shrink or revoke the instant trust drops.
 
-**Live demo:** _add your Vercel URL here after deploying_
+**Live demo:** https://vishwas-finspark.vercel.app
 **Repository:** [github.com/hardik-gexcode/vishwas-console](https://github.com/hardik-gexcode/vishwas-console)
 
 ---
